@@ -1,0 +1,48 @@
+.cc-main .dt-scale i b { display: block; width: 50%; height: 100%; background: var(--sky-5); box-shadow: 3px 0 0 var(--sky-3); }
+.js .cc-main .is-on .dt-week li { animation: deal 640ms calc(250ms + var(--n) * 420ms) var(--ease) both; } .js .cc-main .is-on .dt-scale { animation: show 500ms 2900ms both; } .js .cc-main .is-on .dt-scale i b { animation: balance 1100ms 2900ms cubic-bezier(.3, 1.5, .5, 1) both; }
+@keyframes deal { from { opacity: 0; transform: translate(-40px, 46px) rotate(-9deg) scale(.9); } } .cc-main .dt-week .promo { --from: 1; } .js .cc-main .is-on .dt-week .promo { animation-name: deal-r; } @keyframes deal-r { from { opacity: 0; transform: translate(40px, 46px) rotate(9deg) scale(.9); } }
+@keyframes balance { from { width: 18%; } }
+@container (min-width: 520px) { .cc-main .dm-oneToOne { padding: 0 52px; gap: 28px; } .cc-main .dt-week { gap: 16px; } .cc-main .dt-week li { padding: 16px; border-radius: 16px; } .cc-main .dt-week time { font-size: 13.5px; } .cc-main .dt-week b { font-size: 17px; line-height: 1.2; } .cc-main .dt-week .wave { display: block; inset: 22% 12% auto; width: 76%; } .cc-main .dt-scale { font-size: 15px; } }
+.cc-main .dk-post { inset: 7% auto auto 7%; width: 74%; } .cc-main .dk-post header { display: flex; align-items: center; gap: 9px; padding: 10px 12px; } .cc-main .dk-post header .mute { margin-left: auto; }
+.cc-main .dk-post .u-poster { aspect-ratio: auto; height: 126px; padding: 13px 14px; } .cc-main .dk-post .u-poster b { font-size: 16px; } .cc-main .dk-post .u-poster .wave { inset: auto 0 8px; height: 34%; }
+.cc-main .dk-say { display: flex; align-items: center; gap: 10px; padding: 10px 12px; } .cc-main .dk-say p { line-height: 1.3; } .cc-main .dk-say p span { display: block; width: fit-content; font-weight: 700; font-size: 15px; letter-spacing: .02em; color: var(--color-primary-hover); }
+.cc-main .dk-rule { position: absolute; z-index: 3; right: 4%; top: calc(7% + 112px); display: flex; align-items: center; gap: 11px; padding: 9px 15px 9px 9px; border-radius: 12px; color: #fff; background: rgb(3 24 46 / .88); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .18), 0 20px 34px -14px rgb(3 16 29 / .8); }
+.cc-main .dk-rule i { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: var(--color-accent); color: var(--color-secondary); } .cc-main .dk-rule small { color: var(--sky-5); } .cc-main .dk-rule b { display: block; font-size: 12.5px; line-height: 1.35; }
+.cc-main .dk-chat { inset: calc(7% + 240px) 7% -20px 14%; } .cc-main .dk-log { position: relative; padding: 14px; }
+.cc-main .dk-msg { max-width: 290px; border-radius: 18px 18px 18px 5px; overflow: hidden; background: #EEF3F8; line-height: 1.45; } .cc-main .dk-msg p { padding: 12px 15px; } .cc-main .dk-msg > span { display: block; padding: 10px; text-align: center; font-weight: 600; color: #fff; background: var(--color-primary-hover); }
+.cc-main .dk-dots { position: absolute; left: 14px; top: 14px; display: flex; gap: 5px; padding: 14px 16px; border-radius: 18px 18px 18px 5px; background: #EEF3F8; opacity: 0; } .cc-main .dk-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--color-border-strong); animation: dot 900ms calc(var(--d, 0) * 150ms) infinite; } .cc-main .dk-dots i:nth-child(2) { --d: 1; } .cc-main .dk-dots i:nth-child(3) { --d: 2; }
+@keyframes dot { 0%, 60%, 100% { transform: none; } 30% { transform: translateY(-5px); } }
+.js .cc-main .is-on .dk-say { animation: show 300ms 400ms both; } .js .cc-main .is-on .dk-say p span { animation: type 520ms 650ms steps(5) both; }
+.js .cc-main .is-on .dk-rule { animation: snap 560ms 1500ms cubic-bezier(.3, 1.45, .5, 1) both; } @keyframes snap { from { opacity: 0; transform: scale(.8) translateY(14px); } } .js .cc-main .is-on .dk-rule i { animation: zap 500ms 2050ms both; } @keyframes zap { 40% { box-shadow: 0 0 0 8px rgb(255 208 0 / .35); } to { box-shadow: 0 0 0 14px rgb(255 208 0 / 0); } }
+.js .cc-main .is-on .dk-chat { animation: chat-in 760ms 2250ms var(--ease) both; } @keyframes chat-in { from { opacity: 0; transform: translateY(80px) scale(.96); } }
+.js .cc-main .is-on .dk-dots { animation: dots 1300ms 2850ms both; } @keyframes dots { 0%, 100% { opacity: 0; } 15%, 90% { opacity: 1; } } .js .cc-main .is-on .dk-msg { animation: bubble 460ms 4100ms cubic-bezier(.3, 1.4, .5, 1) both; transform-origin: 0 100%; } @keyframes bubble { from { opacity: 0; transform: scale(.7); } }
+@container (min-width: 520px) {
+  .cc-main .dk-post { inset: 48px auto auto 40px; width: 372px; } .cc-main .dk-post .u-poster { height: 204px; padding: 20px; } .cc-main .dk-post .u-poster b { font-size: 26px; } .cc-main .dk-say { padding: 14px 16px; } .cc-main .dk-say p span { font-size: 19px; } .cc-main .dk-post header { padding: 13px 16px; font-size: 14px; }
+  .cc-main .dk-rule { right: 34px; top: 284px; padding: 12px 20px 12px 12px; } .cc-main .dk-rule i { width: 40px; height: 40px; } .cc-main .dk-rule b { font-size: 14.5px; }
+  .cc-main .dk-chat { inset: 388px 46px -20px 132px; } .cc-main .dk-log { padding: 24px 22px; } .cc-main .dk-msg { max-width: 380px; font-size: 15.5px; } .cc-main .dk-dots { left: 22px; top: 26px; }
+}
+.cc-main .dj-from { inset: 9% 42% auto 5%; background: #EEF1F5; } .cc-main .dj-to { inset: 22% 5% auto 42%; }
+.cc-main .dm-kajabi li { display: flex; align-items: center; gap: 8px; min-height: 42px; padding: 4px 11px; font-size: 12px; font-weight: 500; line-height: 1.25; } .cc-main .dm-kajabi li + li { border-top: 1px solid var(--color-border-subtle); }
+.cc-main .dj-from .w-bar { height: 44px; padding: 0 12px; } .cc-main .dj-from li { color: var(--color-gray-600); opacity: .42; } .cc-main .dj-from li .ic { width: 13px; height: 13px; }
+.cc-main .dj-to .u-cover { height: 78px; border-radius: 0; } .cc-main .dj-to .u-cover b { font-size: 14px; left: 11px; right: 8px; top: 10px; }
+.cc-main .dj-rest { display: grid; justify-items: start; gap: 6px; padding: 11px; border-top: 1px solid var(--color-border-default); font-size: 12px; line-height: 1.35; font-weight: 500; }
+.js .cc-main .is-on .dj-from li { animation: leave 500ms calc(700ms + var(--n) * 480ms) both; } @keyframes leave { from { opacity: 1; } to { opacity: .42; } }
+.js .cc-main .is-on .dj-to li { animation: cross 760ms calc(700ms + var(--n) * 480ms) var(--ease-move) both; } .cc-main .dj-to li { background: #fff; } .cc-main .dj-to li:last-child { border-radius: 0 0 14px 14px; } @keyframes cross { from { opacity: 0; transform: translate(-78%, -34px); border-radius: 10px; } 25%, 70% { opacity: 1; border-radius: 10px; box-shadow: 0 0 0 1px rgb(3 16 29 / .08), 0 18px 30px -12px rgb(3 16 29 / .5); } }
+.js .cc-main .is-on .dj-to .u-tick { animation: pop 380ms calc(1340ms + var(--n) * 480ms) cubic-bezier(.3, 1.5, .5, 1) both; } .js .cc-main .is-on .dj-rest em { animation: pop 420ms 3900ms var(--ease) both; }
+.js .cc-main .is-on .dj-to { overflow: visible; } .cc-main .dj-to .u-cover { border-radius: 14px 14px 0 0; }
+@container (min-width: 520px) {
+  .cc-main .dj-from { inset: 48px auto auto 36px; width: 280px; } .cc-main .dj-to { inset: 116px 36px auto auto; width: 334px; } .cc-main .dm-kajabi li { min-height: 66px; padding: 0 18px; gap: 12px; font-size: 14.5px; } .cc-main .dj-from .w-bar { height: 54px; padding: 0 18px; } .cc-main .dj-to .u-cover { height: 150px; } .cc-main .dj-to .u-cover b { font-size: 24px; left: 20px; right: 12px; top: 18px; } .cc-main .dj-rest { padding: 16px 18px; font-size: 14px; gap: 8px; }
+}    
+.cc-main .dm-kajabi::before { content: ""; position: absolute; inset: 0; background: linear-gradient(175deg, #013A2B, #07833F 48%, var(--ready) 96%, #84FBA4 120%); border-radius: inherit; }
+.js .cc-main .is-on .dm-kajabi::before { animation: show 1400ms 2600ms both; }
+@keyframes show { from { opacity: 0; } to { opacity: 1; } }
+@keyframes gone { from { opacity: 1; } to { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+@keyframes pop { from { opacity: 0; transform: scale(.4); } }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes blink { 50% { opacity: 0; } }
+@container (max-width: 299px) {
+  .cc-main .dm-channels .w { inset-inline: 3%; } .cc-main .dm-channels aside { gap: 0; padding-inline: 6px; } .cc-main .dc-ch { font-size: 11.5px; }
+  .cc-main .dt-week li { aspect-ratio: 1 / 1.75; } .cc-main .dj-to .u-cover b { font-size: 11.5px; letter-spacing: -.03em; white-space: nowrap; }
+  .cc-main .dk-rule { padding-right: 11px; } .cc-main .phone .u-note { gap: 9px; padding: 11px; }
+}
