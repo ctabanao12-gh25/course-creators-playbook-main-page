@@ -1,0 +1,112 @@
+[
+  {
+    "path": "src/main-page/MainPage.tsx",
+    "bytes": 1168,
+    "sha256": "3da9fcda442c055c468c7fdf8570d5ba275b9c7d0bbbe8ee0c3790decca6cb16"
+  },
+  {
+    "path": "src/main-page/assets/fonts/Poppins-Bold.woff2",
+    "bytes": 9844,
+    "sha256": "a20bab06968eb487835d0219eabac48ada3077530e6c5eee9c29ef3d5479fb16"
+  },
+  {
+    "path": "src/main-page/assets/fonts/Poppins-Medium.woff2",
+    "bytes": 9744,
+    "sha256": "0f65220d3a58e2bf0d126533eaee12f0a905f8a2adcb4c8c98a20ef37c387395"
+  },
+  {
+    "path": "src/main-page/assets/fonts/Poppins-Regular.woff2",
+    "bytes": 10036,
+    "sha256": "53f8041665361ec202e3bf956a1d565777c967dcd263139ea299c6917f2df3ba"
+  },
+  {
+    "path": "src/main-page/assets/fonts/Poppins-SemiBold.woff2",
+    "bytes": 10072,
+    "sha256": "48a0fc3591623ff7d2d0cfa0e55ce6e01449b676b2128b718d2d7a3713fb29c3"
+  },
+  {
+    "path": "src/main-page/assets/haplin.webp",
+    "bytes": 220798,
+    "sha256": "66b9dbd92d6cbbdaab1803b7651c006cc42a66f9ebbde5425a7702781044d3cc"
+  },
+  {
+    "path": "src/main-page/assets/highlevel-black.svg",
+    "bytes": 5984,
+    "sha256": "3442c52942384961071bc480d7975dec287e455f8d0f5828b1d33e0cff70e0b8"
+  },
+  {
+    "path": "src/main-page/assets/highlevel-white.svg",
+    "bytes": 5963,
+    "sha256": "ca382522380f67adfa745583cdb6c72f9fa556e457f8331b18f0fe86ab9690bf"
+  },
+  {
+    "path": "src/main-page/behavior.ts",
+    "bytes": 17274,
+    "sha256": "74290d048d9037891d3b3da29014c314422742cbfe464d6fea5dae83a31a4462"
+  },
+  {
+    "path": "src/main-page/campaign.css",
+    "bytes": 102987,
+    "sha256": "370bb60a5900f33d5df280a7338f5e623518a2343b2db3e5fe83857bef301777"
+  },
+  {
+    "path": "src/main-page/links.ts",
+    "bytes": 97,
+    "sha256": "f2c967b60255ee113b8756dca011fe4ddac7667ad8d0b9626eb9f7fe3f06fc5f"
+  },
+  {
+    "path": "src/main-page/sections/Bridge.tsx",
+    "bytes": 6235,
+    "sha256": "662edf2a2053ca96feb209e99eaa77b88e5ed9474d9299d5121f9169167b7726"
+  },
+  {
+    "path": "src/main-page/sections/Closing.tsx",
+    "bytes": 6417,
+    "sha256": "2885c0e75f137587cd606e8245451759870937f99792f44af72556c8dea27a4c"
+  },
+  {
+    "path": "src/main-page/sections/Faq.tsx",
+    "bytes": 1225,
+    "sha256": "b6593b1a089a523d98ac36ea799ee9bbbc58024b142a32ae76841e374d3faf98"
+  },
+  {
+    "path": "src/main-page/sections/Footer.tsx",
+    "bytes": 692,
+    "sha256": "fe57e7f14c231f77cc26fd0f71dbf9c98d3a8a697610bb4568fc1dddaf84c057"
+  },
+  {
+    "path": "src/main-page/sections/Hero.tsx",
+    "bytes": 20920,
+    "sha256": "6b911638910e01407c5842dc7ff0acf0239bb8300ed6abfbb2f04c5d55041427"
+  },
+  {
+    "path": "src/main-page/sections/HowItWorks.tsx",
+    "bytes": 15194,
+    "sha256": "0ff6b79e47e95a5ab6845d1dadc15b9e8793b39b3a97bead4152529613320e17"
+  },
+  {
+    "path": "src/main-page/sections/Icon.tsx",
+    "bytes": 3529,
+    "sha256": "e0367173c52c31cd6ae96c2df3c4fdf9e2be3af5b1d2bdb206ac9007f00c596a"
+  },
+  {
+    "path": "src/main-page/sections/Instructor.tsx",
+    "bytes": 1393,
+    "sha256": "382d079ae6c7c6a07ce5290a6596cee1a0fa74afde0aec5c7ed697c9098bdc9e"
+  },
+  {
+    "path": "src/main-page/sections/Navigation.tsx",
+    "bytes": 1470,
+    "sha256": "6bd5dd30401a30abba9601568ab88a5379d218e6df45a218c0fc8e1f365e2650"
+  },
+  {
+    "path": "src/main-page/sections/WhatsInside.tsx",
+    "bytes": 35141,
+    "sha256": "4b3cbc22fd14c3cd27db3d24a5b5cbcede3e8be8e9d89c5785c75874a9bec1e7"
+  },
+  {
+    "path": "src/main-page/send-lead.ts",
+    "bytes": 569,
+    "sha256": "e3aaf543b8e3191756968da5db0d35033481a3750b2a756863d244d8cf439c37"
+  }
+]
