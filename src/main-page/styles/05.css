@@ -4,7 +4,7 @@
 .cc-main .u-time { position: absolute; inset: auto 24px 24px; height: 5px; border-radius: 3px; background: rgb(255 255 255 / .3); overflow: hidden; }
 .cc-main .u-time i { display: block; height: 100%; border-radius: 3px; background: #fff; transform: scaleX(0); transform-origin: 0 50%; }
 .cc-main .u-course-name { display: block; margin-top: 14px; font: 600 17px/1.35 var(--font) !important; }
-.cc-main .u-course ol { display: grid; padding: 7px; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px rgb(7 34 61 / .07); }
+.cc-main .u-course ol { display: grid; grid-template-columns: minmax(0, 1fr); padding: 7px; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px rgb(7 34 61 / .07); }
 .cc-main .u-course li { display: flex; align-items: center; gap: 11px; height: 35px; padding: 0 10px; border-radius: 7px; color: var(--color-text-secondary); }
 .cc-main .u-course li i { display: grid; place-items: center; width: 21px; height: 21px; border-radius: 50%; background: #EDF1F6; color: var(--color-border-strong); transition: background-color var(--state), color var(--state); }
 .cc-main .u-course li .ic { width: 11px; height: 11px; }

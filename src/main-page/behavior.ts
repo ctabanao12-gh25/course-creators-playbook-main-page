@@ -263,7 +263,7 @@ export function startPage(): () => void {
     const rows = $$('.jy-list li', player), title = $('[data-title]', player);
     const pick = (n, play) => {
       rows.forEach((li, i) => li.classList.toggle('on', i === n));
-      title.textContent = `Lesson ${n + 1}`; player.dataset.tone = n % 4;
+      title.textContent = rows[n].textContent; player.dataset.tone = n % 4;
       player.classList.remove('is-playing'); void player.offsetWidth; player.classList.toggle('is-playing', play);
     };
     const move = (el, ms) => {

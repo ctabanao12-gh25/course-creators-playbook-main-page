@@ -1,6 +1,4 @@
-.cc-main .dt-scale i b { display: block; width: 50%; height: 100%; background: var(--sky-5); box-shadow: 3px 0 0 var(--sky-3); }
-.js .cc-main .is-on .dt-week li { animation: deal 640ms calc(250ms + var(--n) * 420ms) var(--ease) both; } .js .cc-main .is-on .dt-scale { animation: show 500ms 2900ms both; } .js .cc-main .is-on .dt-scale i b { animation: balance 1100ms 2900ms cubic-bezier(.3, 1.5, .5, 1) both; }
-@keyframes deal { from { opacity: 0; transform: translate(-40px, 46px) rotate(-9deg) scale(.9); } } .cc-main .dt-week .promo { --from: 1; } .js .cc-main .is-on .dt-week .promo { animation-name: deal-r; } @keyframes deal-r { from { opacity: 0; transform: translate(40px, 46px) rotate(9deg) scale(.9); } }
+@keyframes deal-r { from { opacity: 0; transform: translate(40px, 46px) rotate(9deg) scale(.9); } }
 @keyframes balance { from { width: 18%; } }
 @container (min-width: 520px) { .cc-main .dm-oneToOne { padding: 0 52px; gap: 28px; } .cc-main .dt-week { gap: 16px; } .cc-main .dt-week li { padding: 16px; border-radius: 16px; } .cc-main .dt-week time { font-size: 13.5px; } .cc-main .dt-week b { font-size: 17px; line-height: 1.2; } .cc-main .dt-week .wave { display: block; inset: 22% 12% auto; width: 76%; } .cc-main .dt-scale { font-size: 15px; } }
 .cc-main .dk-post { inset: 7% auto auto 7%; width: 74%; } .cc-main .dk-post header { display: flex; align-items: center; gap: 9px; padding: 10px 12px; } .cc-main .dk-post header .mute { margin-left: auto; }

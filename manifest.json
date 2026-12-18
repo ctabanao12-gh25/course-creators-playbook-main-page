@@ -41,8 +41,8 @@
   },
   {
     "path": "src/main-page/behavior.ts",
-    "bytes": 17274,
-    "sha256": "74290d048d9037891d3b3da29014c314422742cbfe464d6fea5dae83a31a4462"
+    "bytes": 17276,
+    "sha256": "dcee9706af8b40cdd8453e2d5084d4b09932466391e792e3ccb115a270f0b10a"
   },
   {
     "path": "src/main-page/campaign.css",
@@ -61,8 +61,8 @@
   },
   {
     "path": "src/main-page/sections/Closing.tsx",
-    "bytes": 6417,
-    "sha256": "2885c0e75f137587cd606e8245451759870937f99792f44af72556c8dea27a4c"
+    "bytes": 6419,
+    "sha256": "7f328598fc4d234200822f26b12cd26f7936c2bebfa22b125031925345e2124d"
   },
   {
     "path": "src/main-page/sections/Faq.tsx",
@@ -76,13 +76,13 @@
   },
   {
     "path": "src/main-page/sections/Hero.tsx",
-    "bytes": 20920,
-    "sha256": "6b911638910e01407c5842dc7ff0acf0239bb8300ed6abfbb2f04c5d55041427"
+    "bytes": 21026,
+    "sha256": "2a71935d65c882cc71ec4092b08c80e28055ba973cfe5eefe1e1584e8b015d89"
   },
   {
     "path": "src/main-page/sections/HowItWorks.tsx",
-    "bytes": 15194,
-    "sha256": "0ff6b79e47e95a5ab6845d1dadc15b9e8793b39b3a97bead4152529613320e17"
+    "bytes": 15642,
+    "sha256": "eb78446fef037fe5621fac2ab2e7d76dfe4693716930999fa2a91316d1541266"
   },
   {
     "path": "src/main-page/sections/Icon.tsx",
@@ -111,8 +111,8 @@
   },
   {
     "path": "src/main-page/sections/WhatsInsidePart2.tsx",
-    "bytes": 4369,
-    "sha256": "2c5693d58bd15b4fd5d2851ac6809fc3dea66e9af374c7a2d02a9759ddcde734"
+    "bytes": 4407,
+    "sha256": "1d257803ca6428ed5b7816b3d0b8337e8a95519350177f9927a89729a4989471"
   },
   {
     "path": "src/main-page/sections/WhatsInsidePart3.tsx",
@@ -131,8 +131,8 @@
   },
   {
     "path": "src/main-page/sections/WhatsInsidePart6.tsx",
-    "bytes": 10137,
-    "sha256": "a029acfa71c40fa6335fafb951640c346b7c75472dde772d782d0b5c1394099d"
+    "bytes": 9905,
+    "sha256": "8fe25926f8838231e5a834cae9241d64a2e862b1730ac4397460431d0798be9b"
   },
   {
     "path": "src/main-page/send-lead.ts",
@@ -161,42 +161,42 @@
   },
   {
     "path": "src/main-page/styles/05.css",
-    "bytes": 8764,
-    "sha256": "5948bcd4b839d57064eed9cd7aaca2b25329daa176e752d60bd6856c5e16088f"
+    "bytes": 8803,
+    "sha256": "95779fbc0a14e6fc077b1b96f78769c5db2c518049264b97b14860bb40ef2c03"
   },
   {
     "path": "src/main-page/styles/06.css",
-    "bytes": 8975,
-    "sha256": "694704dfd1213be9e29c6c5f157e50d3d147a916e44c432fb4438e3ee5036c97"
+    "bytes": 8932,
+    "sha256": "3059f16290797f5732dd5fecd908fb74765cd97f07da6e2711f82f8d620f4a2d"
   },
   {
     "path": "src/main-page/styles/07.css",
-    "bytes": 6355,
-    "sha256": "181423c66e6009f6277cadfdddaf3ecd06b64c73e6d28467bc323f004f72382f"
+    "bytes": 6440,
+    "sha256": "f1d8b195c4b730e71a4ee8a29cd86bd1009e3d7a72d942f4d8be65d7db128cc3"
   },
   {
     "path": "src/main-page/styles/08.css",
-    "bytes": 8944,
-    "sha256": "2a6adb005f5a40755aa7f72d0751039956d46d2a2c71a40491b8fd5e9e1d1d3a"
+    "bytes": 8923,
+    "sha256": "991f798c1f5f4332c187b4936c2ade99ad968c9bdd0cd72d77d2c01fc03d512f"
   },
   {
     "path": "src/main-page/styles/09.css",
-    "bytes": 8183,
-    "sha256": "5382fb0e2b964df4b7038b5793d16b7e2201ee3a5d5aa321b8aed821b24ab65d"
+    "bytes": 8435,
+    "sha256": "7accedbcbda7105e8be3f04c5b28a292ceccf0d7be5cab1992407c5a23eafb95"
   },
   {
     "path": "src/main-page/styles/10.css",
-    "bytes": 8991,
-    "sha256": "0f241276a704aafc5bdd7f55426a7bc1fe3d035860a8b6e99e7f0fa6a25c9f6d"
+    "bytes": 8739,
+    "sha256": "4a4bb1f9efb87bd3b94b3d6b59478a7573f7d2d990124d498639cae3cd349c7e"
   },
   {
     "path": "src/main-page/styles/11.css",
-    "bytes": 8999,
-    "sha256": "735d155ba59f879266f1aa5334f09969c14d4e0071e1f52bbf3a70f176021954"
+    "bytes": 8928,
+    "sha256": "7e1251955a000aefb13ef3d7de54cd725a25f2cbbd86a3c9aba1e022174d0e2a"
   },
   {
     "path": "src/main-page/styles/12.css",
-    "bytes": 8634,
-    "sha256": "5602c7d9b5f6f9e9053d0ee2189fc32e7ba26c66a4d37a98349f575c87d08c2a"
+    "bytes": 8019,
+    "sha256": "877a6dc99c7955f7cc6ef95afb1de0c57a997a5eb8bdae42b6cf4c1b0403c8e9"
   }
 ]

@@ -44,7 +44,7 @@ export function HowItWorks() {
                       <i />
                       <i />
                     </span>
-                    <span className="jy-title" data-title="">Lesson 1</span>
+                    <span className="jy-title" data-title="">Welcome</span>
                     <span className="jy-play">
                       <Icon name="play" />
                     </span>
@@ -61,61 +61,61 @@ export function HowItWorks() {
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 1
+                      <span>Welcome</span>
                     </li>
                     <li>
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 2
+                      <span>Build your first community</span>
                     </li>
                     <li>
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 3
+                      <span>Build a free course and embed it in your community</span>
                     </li>
                     <li>
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 4
+                      <span>Make a welcome post (the right way)</span>
                     </li>
                     <li>
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 5
+                      <span>Build a lander to funnel in members</span>
                     </li>
                     <li>
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 6
+                      <span>Build a welcome workflow</span>
                     </li>
                     <li>
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 7
+                      <span>Mechanisms for ascension</span>
                     </li>
                     <li>
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 8
+                      <span>Empower and engage your community</span>
                     </li>
                     <li>
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 9
+                      <span>Promote your community</span>
                     </li>
                     <li>
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 10
+                      <span>Conclusion</span>
                     </li>
                   </ol>
                 </div>
@@ -349,9 +349,7 @@ export function HowItWorks() {
             </i>
             <p>
               <button type="button" aria-pressed="true">Get free access.</button>
-              {" Enter your name and email, and "}
-              <span className="nb">lesson 1</span>
-              {" opens."}
+              {" Enter your name and email, then check your inbox for your access email and click Activate."}
             </p>
           </li>
           <li data-item="">
@@ -359,7 +357,11 @@ export function HowItWorks() {
               <b />
             </i>
             <p>
-              <button type="button" aria-pressed="false">Install the snapshot.</button>
+              <button type="button" aria-pressed="false">
+                {"Install the "}
+                <span className="nb">1-click</span>
+                {" template (we call this a snapshot at HighLevel)."}
+              </button>
               {" "}
               <span className="nb">Lesson 1</span>
               {" links a snapshot with the community, course, signup page, and welcome workflow already built. You need a HighLevel account for this step, so start a free "}
@@ -373,7 +375,7 @@ export function HowItWorks() {
             </i>
             <p>
               <button type="button" aria-pressed="false">
-                {"Follow Haplin through "}
+                {"Follow along through the "}
                 <span className="nb">10 lessons</span>
                 .
               </button>

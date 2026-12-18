@@ -1,3 +1,4 @@
+.cc-main .t-course i .ic { width: 25px; height: 25px; margin-left: 2px; }
 .cc-main .t-mail > b { position: absolute; left: 24px; top: 22px; font: 700 1.5rem/1.15 var(--font); letter-spacing: -.025em; }
 .cc-main .t-mail > div { position: absolute; inset: auto 20px 24px; display: flex; gap: 14px; align-items: center; padding: 18px; border-radius: 16px; background: #fff; font: 400 .8125rem/1.45 var(--font); color: var(--color-text-secondary); box-shadow: 0 0 0 1px rgb(7 34 61 / .05), 0 22px 36px -18px rgb(7 60 120 / .45); }
 .cc-main .t-mail > div > .ic { flex: none; width: 24px; height: 24px; color: var(--color-primary-hover); }
@@ -45,7 +46,7 @@
   .cc-main .hero-stage .rim { height: 540px; }
   .cc-main .u-course { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .cc-main .u-screen { height: 210px; } .cc-main .u-course-name { display: none; }
-  .cc-main .u-course ol { grid-template-rows: repeat(5, auto); grid-auto-flow: column; grid-auto-columns: 1fr; }
+  .cc-main .u-course ol { grid-template-rows: repeat(5, auto); grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
   .cc-main .u-app { grid-template-columns: 236px minmax(0, 1fr); }
   .cc-main .u-search { display: none; }
   .cc-main .u-bell { margin-left: auto; }

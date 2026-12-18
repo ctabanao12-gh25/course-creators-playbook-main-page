@@ -22,4 +22,3 @@ Leave the rest as it is. The words are approved copy. Styles live in `styles`, w
 ## Still missing
 
 - Text message consent wording. A yellow note shows in its place when someone types a phone number.
-- Lesson titles. Lessons are called "Lesson 1" to "Lesson 10" until then.

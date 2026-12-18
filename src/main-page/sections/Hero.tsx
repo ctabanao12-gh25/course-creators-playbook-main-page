@@ -14,11 +14,7 @@ export function Hero() {
               {" snapshot"}
             </span>
           </h1>
-          <p className="sub">
-            {"Paying one app for your community, another for your course, and a third for emails? In 10 short lessons, Haplin shows you how to run all three in HighLevel, then hands you a "}
-            <span className="nb">1-click</span>
-            {" snapshot with every piece prebuilt."}
-          </p>
+          <p className="sub">Paying one app for your community, another for your course, and a third for emails? Learn how to run all three in HighLevel in 10 short lessons, plus get pre-built, ready-to-use templates.</p>
         </div>
         <form className="lead-form glass" id="get-the-playbook" method="post" noValidate data-lead-form="" data-next={links.thankYou}>
           <div className="field">
@@ -83,11 +79,7 @@ export function Hero() {
             </svg>
             <i className="btn-wait" />
           </button>
-          <p className="under">
-            {"Free. "}
-            <span className="nb">Lesson 1</span>
-            {" opens right away, and the snapshot link is inside."}
-          </p>
+          <p className="under">Free. Your access link arrives by email in about a minute.</p>
           <p className="form-status" role="alert" data-status="" />
         </form>
       </div>
@@ -339,7 +331,7 @@ export function Hero() {
                       <svg className="wave" viewBox="0 0 360 100" preserveAspectRatio="none" aria-hidden="true">
                         <path d="M3.0 48.0V52.0M9.0 43.3V56.7M15.0 40.6V59.4M21.0 42.4V57.6M27.0 45.2V54.8M33.0 43.8V56.2M39.0 37.3V62.7M45.0 31.3V68.7M51.0 33.7V66.3M57.0 41.6V58.4M63.0 24.4V75.6M69.0 14.8V85.2M75.0 20.4V79.6M81.0 37.9V62.1M87.0 30.8V69.2M93.0 23.7V76.3M99.0 29.5V70.5M105.0 39.4V60.6M111.0 42.4V57.6M117.0 35.1V64.9M123.0 25.0V75.0M129.0 24.6V75.4M135.0 39.5V60.5M141.0 21.4V78.6M147.0 4.7V95.3M153.0 7.1V92.9M159.0 27.7V72.3M165.0 31.2V68.8M171.0 17.1V82.9M177.0 20.3V79.7M183.0 33.2V66.8M189.0 41.9V58.1M195.0 39.2V60.8M201.0 29.1V70.9M207.0 24.4V75.6M213.0 34.4V65.6M219.0 28.5V71.5M225.0 9.3V90.7M231.0 6.2V93.8M237.0 22.1V77.9M243.0 38.3V61.7M249.0 20.8V79.2M255.0 19.2V80.8M261.0 30.0V70.0M267.0 41.4V58.6M273.0 42.4V57.6M279.0 37.9V62.1M285.0 32.2V67.8M291.0 35.7V64.3M297.0 39.0V61.0M303.0 25.2V74.8M309.0 20.5V79.5M315.0 28.4V71.6M321.0 43.4V56.6M327.0 34.8V65.2M333.0 32.6V67.4M339.0 38.0V62.0M345.0 44.5V55.5M351.0 46.3V53.7M357.0 48.0V52.0" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" fill="none" vectorEffect="non-scaling-stroke" />
                       </svg>
-                      <b>Lesson 1</b>
+                      <b>Welcome</b>
                       <i className="u-start">
                         <Icon name="play" />
                         <Icon name="pause" />
@@ -355,61 +347,61 @@ export function Hero() {
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 1
+                      <span>Welcome</span>
                     </li>
                     <li data-lesson="2">
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 2
+                      <span>Build your first community</span>
                     </li>
                     <li data-lesson="3">
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 3
+                      <span>Build a free course and embed it in your community</span>
                     </li>
                     <li data-lesson="4">
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 4
+                      <span>Make a welcome post (the right way)</span>
                     </li>
                     <li data-lesson="5">
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 5
+                      <span>Build a lander to funnel in members</span>
                     </li>
                     <li data-lesson="6">
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 6
+                      <span>Build a welcome workflow</span>
                     </li>
                     <li data-lesson="7">
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 7
+                      <span>Mechanisms for ascension</span>
                     </li>
                     <li data-lesson="8">
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 8
+                      <span>Empower and engage your community</span>
                     </li>
                     <li data-lesson="9">
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 9
+                      <span>Promote your community</span>
                     </li>
                     <li data-lesson="10">
                       <i>
                         <Icon name="play" />
                       </i>
-                      Lesson 10
+                      <span>Conclusion</span>
                     </li>
                   </ol>
                 </div>

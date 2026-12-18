@@ -37,7 +37,7 @@ export function WhatsInsidePart6() {
           </div>
           <div className="index-vis" id="outcome-2">
             <div>
-              <div className="dm dm-welcomePost" role="img" aria-label="A welcome post with three first steps. The sales pitch at the end is selected and deleted, then the post is pinned">
+              <div className="dm dm-welcomePost" role="img" aria-label="A welcome post with three first steps is pinned to the top of the community">
                 <div className="w">
                   <span className="dw-pin">
                     <Icon name="pin" />
@@ -72,11 +72,6 @@ export function WhatsInsidePart6() {
                       <span>Post your first win</span>
                     </li>
                   </ol>
-                  <div className="dw-pitch">
-                    <p>
-                      <span>P.S. My paid offer is open.</span>
-                    </p>
-                  </div>
                   <footer className="dw-foot">
                     <span>
                       <Icon name="like" />
@@ -131,8 +126,8 @@ export function WhatsInsidePart6() {
                           </b>
                           <time>30s ago</time>
                         </span>
-                        <strong>You’re in. Open lesson 1.</strong>
-                        <p>Your lesson 1 link is inside.</p>
+                        <strong>You’re in!</strong>
+                        <p>Click Activate to get started.</p>
                       </div>
                     </div>
                     <span className="ph-wait">
@@ -166,13 +161,13 @@ export function WhatsInsidePart6() {
         <WhatsInsidePart4 />
         <li data-item="">
           <button type="button" aria-expanded="false" aria-controls="outcome-6">
-            <span>How a keyword comment</span>
+            <span>The keyword comment</span>
             <i className="plus" aria-hidden="true" />
           </button>
           <div className="index-more">
             <div>
               {" "}
-              <p>on Facebook or Instagram sends a private message automatically</p>
+              <p>on Facebook or Instagram that sends a private message automatically</p>
               <i className="bar">
                 <b />
               </i>

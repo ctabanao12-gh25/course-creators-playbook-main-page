@@ -4,14 +4,14 @@
 .cc-main .index .bar { height: 2px; }
 .cc-main .plus { display: none; }
 @media (min-width: 900px) {
-  .cc-main .index { --stage: 55%; position: relative; display: grid; align-content: center; gap: clamp(14px, 1.5vw, 21px); min-height: 680px; padding-right: calc(var(--stage) + clamp(32px, 4vw, 56px)); }
+  .cc-main .index { --stage: 46%; position: relative; display: grid; align-content: center; gap: clamp(14px, 1.5vw, 21px); min-height: clamp(480px, 39vw, 560px); padding-right: calc(var(--stage) + clamp(32px, 4vw, 56px)); }
   .cc-main .index::before { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: var(--stage); border-radius: 22px; background: linear-gradient(175deg, var(--sky-2) 0, var(--sky-3) 42%, var(--sky-4) 78%, var(--sky-5) 108%); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .12), inset 0 1px 0 rgb(255 255 255 / .25); }
   .js .cc-main .index-more { display: grid; grid-template-rows: 0fr; visibility: hidden; opacity: 0; transition: grid-template-rows 520ms var(--ease), opacity 200ms, visibility 0s 200ms; }
   .cc-main .index-more > div { min-height: 0; overflow: hidden; }
   .cc-main .index-more p { min-height: calc(3.2em + 26px); padding: 8px 0 18px; } 
   .cc-main .is-on > .index-more { grid-template-rows: 1fr; visibility: visible; opacity: 1; transition: grid-template-rows 520ms var(--ease), opacity 320ms 120ms; }
   .cc-main .index-vis { position: absolute; right: 0; top: 0; bottom: 0; width: var(--stage); overflow: hidden; border-radius: 22px; opacity: 0; visibility: hidden; transition: opacity 220ms, visibility 0s 220ms; }
-  .cc-main .index-vis > div { height: 100%; }
+  .cc-main .index-vis > div { height: 100%; zoom: .82; }
   .cc-main .is-on .index-vis { opacity: 1; visibility: visible; transition: opacity 320ms; }
 }
 .cc-main .instructor-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 7vw, 104px); align-items: center; }
@@ -83,4 +83,3 @@
 .cc-main .t-course .wave { position: absolute; inset: auto 0 24px; width: 100%; height: 88px; opacity: .4; }
 .cc-main .t-course .wave + .wave { opacity: 1; clip-path: inset(0 58% 0 0); }
 .cc-main .t-course i { position: absolute; right: 22px; bottom: 42px; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; color: var(--color-secondary); background: #fff; box-shadow: 0 14px 24px -10px rgb(3 16 29 / .5); }
-.cc-main .t-course i .ic { width: 25px; height: 25px; margin-left: 2px; }

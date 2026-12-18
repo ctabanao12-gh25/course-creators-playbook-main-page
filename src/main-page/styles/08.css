@@ -75,11 +75,11 @@
 .cc-main .steps p { color: var(--color-text-secondary); }
 .cc-main .steps button { display: inline; padding: 0; border: 0; background: none; font: 600 1rem/1.6 var(--font); color: var(--color-text-primary); cursor: pointer; text-align: left; transition: color var(--fast); }
 .cc-main .steps li:hover button, .cc-main .steps li.is-on button { color: var(--color-primary-hover); }
-.cc-main .jy-access { display: grid; grid-template-columns: 340px minmax(0, 1fr); height: 100%; background: #F6F8FB; }
+.cc-main .jy-access { display: grid; grid-template-columns: 300px minmax(0, 1fr); height: 100%; background: #F6F8FB; }
 .cc-main .jy-form { display: grid; gap: 14px; align-content: center; padding: 34px; background: #fff; border-right: 1px solid var(--color-border-subtle); }
 .cc-main .jy-form label, .cc-main .jy-fields label { display: grid; gap: 5px; }
 .cc-main .jy-form .u-btn { min-height: 40px; font-size: 13px; }
-.cc-main .jy-player { display: grid; grid-template-columns: minmax(0, 1fr) 176px; gap: 20px; padding: 28px; align-items: start; align-content: center; }
+.cc-main .jy-player { display: grid; grid-template-columns: minmax(0, 1fr) 232px; gap: 20px; padding: 28px; align-items: start; align-content: center; }
 .cc-main .jy-screen { position: relative; aspect-ratio: 16 / 10.6; border-radius: 12px; overflow: hidden; color: var(--tone-ink); background: #0A5CB4; box-shadow: 0 30px 50px -30px rgb(3 16 29 / .7); transition: color 320ms; }
 .cc-main .jy-player { --tone-ink: #fff; --tone-on: #064FA5; --tone-tint: #E2F1FF; }
 .cc-main .jy-player[data-tone="1"] { --tone-ink: #04361A; --tone-on: #0A5C2B; --tone-tint: #DDFBE6; }
@@ -90,7 +90,7 @@
 .cc-main .jy-tones i:nth-child(3) { background: linear-gradient(165deg, #FFC400, #FFDB4D 60%, #FFF0AE); }
 .cc-main .jy-tones i:nth-child(4) { background: linear-gradient(165deg, #4C22B0, #7C4DEB 60%, #B99CFF); }
 .cc-main [data-tone="0"] .jy-tones i:nth-child(1), .cc-main [data-tone="1"] .jy-tones i:nth-child(2), .cc-main [data-tone="2"] .jy-tones i:nth-child(3), .cc-main [data-tone="3"] .jy-tones i:nth-child(4) { opacity: 1; }
-.cc-main .jy-title { position: absolute; left: 26px; top: 22px; font: 700 34px/1.1 var(--font); letter-spacing: -.02em; }
+.cc-main .jy-title { position: absolute; left: 26px; right: 26px; top: 22px; font: 700 34px/1.1 var(--font); letter-spacing: -.02em; }
 .cc-main .jy-play { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: #fff; color: var(--color-secondary); }
 .cc-main .jy-play .ic { width: 26px; height: 26px; margin-left: 2px; }
 .cc-main .jy-screen .jy-play { position: absolute; inset: 0; margin: auto; transition: opacity 240ms, transform 240ms; }
@@ -99,7 +99,7 @@
 .cc-main .jy-bar i { flex: 1; height: 4px; border-radius: 2px; background: color-mix(in srgb, currentColor 26%, transparent); }
 .cc-main .jy-bar b { display: block; width: 34%; height: 100%; border-radius: 2px; background: currentColor; transform-origin: 0 50%; }
 .cc-main .jy-list li { display: flex; align-items: center; gap: 9px; padding: 8px 10px; border-radius: 7px; color: var(--color-gray-600); }
-.cc-main .jy-list i { display: grid; } .cc-main .jy-list .ic { width: 14px; height: 14px; }
+.cc-main .jy-list i { display: grid; } .cc-main .jy-list span, .cc-main .u-course li span { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; } .cc-main .jy-list .ic { width: 14px; height: 14px; }
 .cc-main .jy-list li:not(.on) i { opacity: .4; }
 .cc-main .jy-list .on { background: var(--tone-tint); color: var(--tone-on); font-weight: 600; }
 .cc-main .jy-list .is-hover:not(.on) { background: rgb(7 34 61 / .06); }
@@ -107,5 +107,3 @@
 .cc-main .is-running .scene.is-on .typed { animation: type 620ms steps(14) var(--td, 260ms) both; }
 .cc-main .jy-form label:nth-of-type(2) { --td: 780ms; }
 @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
-.cc-main .is-running .scene.is-on .jy-form .u-btn { animation: press 320ms 1500ms both; }
-@keyframes press { 40% { transform: scale(.96); filter: brightness(.94); } }

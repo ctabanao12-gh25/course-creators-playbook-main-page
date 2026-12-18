@@ -1,3 +1,5 @@
+.cc-main .is-running .scene.is-on .jy-form .u-btn { animation: press 320ms 1500ms both; }
+@keyframes press { 40% { transform: scale(.96); filter: brightness(.94); } }
 .cc-main .is-running .jy-player:not(.is-playing) .jy-bar b { transform: scaleX(0); }
 .cc-main .is-running .is-playing .jy-bar b { animation: grow 2.6s linear both; }
 @media (prefers-reduced-motion: no-preference) { .js .cc-main .journey [data-reel]:not(.is-running) .typed { clip-path: inset(0 100% 0 0); } }
@@ -56,7 +58,7 @@
 .cc-main .is-running .scene.is-on .jy-site :is(.f1, .f2, .f3) { animation: land 480ms calc(var(--td) + 420ms) var(--ease) both; }
 @keyframes land { from { opacity: 0; transform: translateY(6px); background: var(--color-primary-subtle); box-shadow: 0 0 0 8px var(--color-primary-subtle); } }
 @media (max-width: 1099px) {
-  .cc-main .jy-player { grid-template-columns: minmax(0, 1fr) 124px; gap: 14px; padding: 24px; }
+  .cc-main .jy-player { grid-template-columns: minmax(0, 1fr) 168px; gap: 14px; padding: 24px; } .cc-main .jy-title { font-size: 28px; }
   .cc-main .jy-build { grid-template-columns: 340px minmax(0, 1fr); }
 }
 @media (max-width: 899px) {
@@ -64,5 +66,6 @@
   .cc-main .steps li { position: relative; padding: 12px 0 12px 20px; }
   .cc-main .jy-access { grid-template-columns: 280px minmax(0, 1fr); } .cc-main .jy-form { padding: 24px; }
   .cc-main .jy-player { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 12px; } .cc-main .jy-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; } .cc-main .jy-list li { justify-content: center; padding: 7px 2px; font-size: 12px; white-space: nowrap; } .cc-main .jy-list li > i, .cc-main .jy-list li:nth-child(n + 5) { display: none; }
+  .cc-main .jy-list span { display: block; }
   .cc-main .jy-account { grid-template-columns: 62px minmax(0, 1fr); } .cc-main .jy-account aside span { font-size: 0; justify-content: center; } .cc-main .jy-modal { left: calc(50% + 31px); width: min(468px, calc(100% - 94px)); }
 }

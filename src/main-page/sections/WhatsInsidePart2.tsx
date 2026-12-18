@@ -5,13 +5,13 @@ export function WhatsInsidePart2() {
   return (
     <li data-item="">
       <button type="button" aria-expanded="false" aria-controls="outcome-7">
-        <span>Coming from Kajabi?</span>
+        <span>The Kajabi importer</span>
         <i className="plus" aria-hidden="true" />
       </button>
       <div className="index-more">
         <div>
           {" "}
-          <p>How to import your published lessons</p>
+          <p>that brings over your published lessons, so you don’t start from scratch</p>
           <i className="bar">
             <b />
           </i>
